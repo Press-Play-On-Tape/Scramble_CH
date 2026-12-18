@@ -1,0 +1,16 @@
+{
+  "id": "scrambler",
+  "title": "SCRAMBLER",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Fly your ship through the caverns, shooting and bombing as you go. Fuel burns away as you fly and blowing up the fuel dumps tops it up.",
+  "genre": "Shooter",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Fly"},
+    {"control": "A", "action": "Fire / start / confirm"},
+    {"control": "B", "action": "Drop a bomb; on the title: the high scores"},
+    {"control": "UP / DOWN", "action": "On the title: music, effects, both or none"},
+    {"control": "START", "action": "Skip the splash (hold 3 s: back to the game menu)"}
+  ]
+}
